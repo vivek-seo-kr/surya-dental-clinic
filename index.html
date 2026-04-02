@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surya Dental Clinic & Implant Center | Shimla</title>
+    <meta name="description" content="Premium dental care and implant center in Shimla, Himachal Pradesh. Led by Dr. Kaushal and Ruchi Ma'am.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        sky: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        slate: {
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            opacity: 0;
+        }
+        .faq-content.open {
+            max-height: 500px;
+            opacity: 1;
+        }
+        .rotate-icon {
+            transition: transform 0.3s ease;
+        }
+        .rotate-icon.open {
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-900 selection:bg-sky-100 selection:text-sky-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-transparent py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="#hero" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 bg-sky-600 rounded-xl flex items-center justify-center text-white shadow-lg shadow-sky-200 group-hover:scale-110 transition-transform">
+                    <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-slate-900 leading-none">SURYA DENTAL</h1>
+                    <p class="text-[10px] font-semibold text-sky-600 tracking-[0.2em] uppercase mt-0.5">& Implant Center</p>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#services" class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors">Services</a>
+                <a href="#about" class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors">About</a>
+                <a href="#reviews" class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors">Reviews</a>
+                <a href="#faq" class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors">FAQ</a>
+                <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors">Contact</a>
+                <a href="tel:09459728999" class="bg-sky-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-sky-700 transition-all shadow-lg shadow-sky-100 flex items-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    094597 28999
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-toggle" class="md:hidden p-2 text-slate-600">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-white pt-24 px-6 md:hidden hidden">
+        <div class="flex flex-col gap-6">
+            <a href="#services" class="mobile-link text-2xl font-bold text-slate-900 text-left">Services</a>
+            <a href="#about" class="mobile-link text-2xl font-bold text-slate-900 text-left">About</a>
+            <a href="#reviews" class="mobile-link text-2xl font-bold text-slate-900 text-left">Reviews</a>
+            <a href="#faq" class="mobile-link text-2xl font-bold text-slate-900 text-left">FAQ</a>
+            <a href="#contact" class="mobile-link text-2xl font-bold text-slate-900 text-left">Contact</a>
+            <a href="tel:09459728999" class="bg-sky-600 text-white p-4 rounded-2xl text-center font-bold flex items-center justify-center gap-3">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+                Call Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-sky-50 rounded-l-[100px] hidden lg:block"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-sky-100 text-sky-700 rounded-full text-xs font-bold uppercase tracking-wider mb-6">
+                        <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                        Top Rated Clinic in Shimla
+                    </div>
+                    <h2 class="text-5xl lg:text-7xl font-extrabold text-slate-900 tracking-tight leading-[1.1] mb-6">
+                        Your Smile, <br>
+                        <span class="text-sky-600">Our Passion.</span>
+                    </h2>
+                    <p class="text-lg text-slate-600 mb-8 max-w-lg leading-relaxed">
+                        Experience world-class dental care at Surya Dental Clinic. From routine check-ups to advanced implants, we mend smiles with kindness and precision.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-sky-600 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-sky-700 transition-all shadow-xl shadow-sky-200 flex items-center justify-center gap-2 group">
+                            Book Appointment
+                            <i data-lucide="chevron-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="tel:09459728999" class="bg-white border-2 border-slate-200 text-slate-900 px-8 py-4 rounded-2xl font-bold text-lg hover:border-sky-600 hover:text-sky-600 transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            Call Clinic
+                        </a>
+                    </div>
+                    
+                    <div class="mt-12 flex items-center gap-6">
+                        <div class="flex -space-x-3">
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 overflow-hidden">
+                                <img src="https://picsum.photos/seed/user1/100/100" alt="User" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                            </div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 overflow-hidden">
+                                <img src="https://picsum.photos/seed/user2/100/100" alt="User" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                            </div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 overflow-hidden">
+                                <img src="https://picsum.photos/seed/user3/100/100" alt="User" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                            </div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 overflow-hidden">
+                                <img src="https://picsum.photos/seed/user4/100/100" alt="User" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                            <p class="text-sm font-bold text-slate-900">5.0 Rating (60+ Reviews)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative z-10 rounded-[40px] overflow-hidden shadow-2xl shadow-slate-200 aspect-[4/5] lg:aspect-square">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerpOWoUTvttErryvPZ2BiPIgyvQVewdwVgWQ-d2lXYJNhxz3rG622bZ2mhu07VdSXcMQkim-0LNMARs0bVdf6s4WlZdow1iGaWz4Zt5ggCda13xz76LhIwcBHFBTKdmCMyxt822=s1360-w1360-h1020-rw" alt="Surya Dental Clinic & Implant Center" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent"></div>
+                    </div>
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 z-20 bg-white p-6 rounded-3xl shadow-xl border border-slate-100 max-w-[240px] animate-bounce-slow">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 bg-green-100 text-green-600 rounded-full flex items-center justify-center">
+                                <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                            </div>
+                            <p class="font-bold text-slate-900">Expert Care</p>
+                        </div>
+                        <p class="text-sm text-slate-500">Dr. Kaushal and his team provide personalized treatment for every patient.</p>
+                    </div>
+
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-sky-200/30 rounded-full blur-3xl -z-10"></div>
+                    <div class="absolute -bottom-12 -left-12 w-64 h-64 bg-sky-100/50 rounded-full blur-3xl -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div>
+                    <p class="text-4xl font-extrabold text-sky-400 mb-1">5.0</p>
+                    <p class="text-sm font-medium text-slate-400 uppercase tracking-widest">Google Rating</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-sky-400 mb-1">60+</p>
+                    <p class="text-sm font-medium text-slate-400 uppercase tracking-widest">Happy Reviews</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-sky-400 mb-1">4+</p>
+                    <p class="text-sm font-medium text-slate-400 uppercase tracking-widest">Years of Excellence</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-extrabold text-sky-400 mb-1">100%</p>
+                    <p class="text-sm font-medium text-slate-400 uppercase tracking-widest">Patient Care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-sky-600 uppercase tracking-[0.3em] mb-4">Our Expertise</h2>
+                <h3 class="text-4xl font-extrabold text-slate-900 mb-6">Comprehensive Dental Solutions</h3>
+                <p class="text-lg text-slate-600">We offer a wide range of dental services using the latest technology to ensure your comfort and health.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-[32px] shadow-sm border border-slate-100 hover:shadow-xl hover:shadow-sky-100/50 transition-all hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-4">Dental Implants</h4>
+                    <p class="text-slate-500 leading-relaxed">Permanent and natural-looking solutions for missing teeth using advanced implant technology.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[32px] shadow-sm border border-slate-100 hover:shadow-xl hover:shadow-sky-100/50 transition-all hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-4">Smile Mending</h4>
+                    <p class="text-slate-500 leading-relaxed">Transform your smile with our specialized cosmetic treatments and orthodontic care.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[32px] shadow-sm border border-slate-100 hover:shadow-xl hover:shadow-sky-100/50 transition-all hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-4">General Dentistry</h4>
+                    <p class="text-slate-500 leading-relaxed">Comprehensive check-ups, cleanings, and preventative care for the whole family.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[32px] shadow-sm border border-slate-100 hover:shadow-xl hover:shadow-sky-100/50 transition-all hover:-translate-y-2">
+                    <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-4">Emergency Care</h4>
+                    <p class="text-slate-500 leading-relaxed">Quick and efficient relief for dental pain and urgent oral health issues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="rounded-[40px] overflow-hidden shadow-2xl shadow-slate-200 aspect-[4/3] lg:aspect-square">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipNA8oxu0HbN529WxSSgrt1l-crOe9KiPLkcOpgz=s1360-w1360-h1020-rw" alt="Surya Dental Clinic Facility" class="w-full h-full object-cover" referrerpolicy="no-referrer">
+                    </div>
+                    <div class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-sky-100 rounded-full blur-[120px] opacity-50"></div>
+                </div>
+
+                <div>
+                    <h2 class="text-sm font-bold text-sky-600 uppercase tracking-[0.3em] mb-4">About the Clinic</h2>
+                    <h3 class="text-4xl font-extrabold text-slate-900 mb-8">Meet Dr. Kaushal & Ruchi Ma'am</h3>
+                    <div class="space-y-6 text-lg text-slate-600 leading-relaxed">
+                        <p>
+                            At Surya Dental Clinic & Implant Center, we believe that a healthy smile is the foundation of confidence. Led by the experienced <span class="font-bold text-slate-900">Dr. Kaushal</span> and <span class="font-bold text-slate-900">Ruchi Ma'am</span>, our clinic has become a trusted name in Shimla for compassionate dental care.
+                        </p>
+                        <p>
+                            Our team is dedicated to providing a friendly, family-like atmosphere where every patient feels heard and cared for. We specialize in mending smiles and restoring oral health with the highest standards of professionalism.
+                        </p>
+                        <ul class="space-y-4 pt-4">
+                            <li class="flex items-center gap-3 text-slate-900 font-medium">
+                                <div class="w-6 h-6 bg-sky-100 text-sky-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                Personalized treatment plans
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-900 font-medium">
+                                <div class="w-6 h-6 bg-sky-100 text-sky-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                State-of-the-art dental technology
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-900 font-medium">
+                                <div class="w-6 h-6 bg-sky-100 text-sky-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                Compassionate and friendly staff
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-900 font-medium">
+                                <div class="w-6 h-6 bg-sky-100 text-sky-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                Convenient location in Bhattakufer
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-64 h-64 bg-sky-500 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-sky-600 rounded-full blur-[150px]"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="text-sm font-bold text-sky-400 uppercase tracking-[0.3em] mb-4">Testimonials</h2>
+                    <h3 class="text-4xl font-extrabold mb-6">What Our Patients Say</h3>
+                    <p class="text-slate-400 text-lg">We take pride in the relationships we build with our patients. Here are some of their experiences.</p>
+                </div>
+                <div class="flex items-center gap-4 bg-white/5 p-6 rounded-3xl border border-white/10">
+                    <div class="text-center">
+                        <p class="text-3xl font-bold">5.0</p>
+                        <div class="flex items-center gap-1 text-amber-400 justify-center my-1">
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                        </div>
+                        <p class="text-xs text-slate-500 uppercase font-bold tracking-widest">Google Rating</p>
+                    </div>
+                    <div class="w-px h-12 bg-white/10"></div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold">60+</p>
+                        <p class="text-xs text-slate-500 uppercase font-bold tracking-widest mt-4">Reviews</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/5 backdrop-blur-sm p-8 rounded-[32px] border border-white/10 flex flex-col">
+                    <div class="flex items-center gap-1 text-amber-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-8 flex-grow leading-relaxed">"Alright, so I have been having my treatment at this place from the past four years and trust me, the experience has been magnificent. The team members are really kind and polite, and they’ve been very cooperative through my journey."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-sky-500/20 flex items-center justify-center text-sky-400 font-bold text-xl">S</div>
+                        <div>
+                            <h4 class="font-bold text-white">Simran Mehta</h4>
+                            <p class="text-xs text-slate-500">11 months ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-sm p-8 rounded-[32px] border border-white/10 flex flex-col">
+                    <div class="flex items-center gap-1 text-amber-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-8 flex-grow leading-relaxed">"If you are looking for a place where you can mend your smile, Surya Dental clinic is the right place. Got my treatment done by Dr. Kaushal and I am really happy. Dr. Kaushal and Ruchi ma'am are very nice and attend everyone with a smile."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-sky-500/20 flex items-center justify-center text-sky-400 font-bold text-xl">N</div>
+                        <div>
+                            <h4 class="font-bold text-white">Netika Rajput</h4>
+                            <p class="text-xs text-slate-500">2 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-sm p-8 rounded-[32px] border border-white/10 flex flex-col">
+                    <div class="flex items-center gap-1 text-amber-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-8 flex-grow leading-relaxed">"The best dental care I have ever experienced! Dentist and his staff were incredible. Their kindness and compassion towards me was something I had never experienced in Shimla. Professional, courteous, and friendly staff."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-sky-500/20 flex items-center justify-center text-sky-400 font-bold text-xl">M</div>
+                        <div>
+                            <h4 class="font-bold text-white">Mahesh Sharma</h4>
+                            <p class="text-xs text-slate-500">4 years ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="https://share.google/RyGgngVrEf0RkZKqT" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sky-400 font-bold hover:text-sky-300 transition-colors group">
+                    View all Google Reviews
+                    <i data-lucide="chevron-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-sky-600 uppercase tracking-[0.3em] mb-4">Common Questions</h2>
+                <h3 class="text-4xl font-extrabold text-slate-900">Frequently Asked Questions</h3>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all faq-item">
+                    <button class="w-full p-6 text-left flex items-center justify-between gap-4 faq-button">
+                        <span class="font-bold text-slate-900">What are the clinic timings?</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-sky-600 rotate-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="p-6 pt-0 text-slate-600 border-t border-slate-50">
+                            We are open Monday to Saturday, from 10:00 AM to 7:00 PM. We are closed on Sundays.
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all faq-item">
+                    <button class="w-full p-6 text-left flex items-center justify-between gap-4 faq-button">
+                        <span class="font-bold text-slate-900">Do you provide dental implants?</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-sky-600 rotate-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="p-6 pt-0 text-slate-600 border-t border-slate-50">
+                            Yes, we specialize in advanced dental implants and smile mending treatments using state-of-the-art technology.
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all faq-item">
+                    <button class="w-full p-6 text-left flex items-center justify-between gap-4 faq-button">
+                        <span class="font-bold text-slate-900">Where is the clinic located?</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-sky-600 rotate-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="p-6 pt-0 text-slate-600 border-t border-slate-50">
+                            We are located in Bhattakufer, Shimla, Himachal Pradesh 171006. You can find us easily on Google Maps.
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden transition-all faq-item">
+                    <button class="w-full p-6 text-left flex items-center justify-between gap-4 faq-button">
+                        <span class="font-bold text-slate-900">How can I book an appointment?</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5 text-sky-600 rotate-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="p-6 pt-0 text-slate-600 border-t border-slate-50">
+                            You can call us directly at 094597 28999 to schedule your visit. We recommend booking in advance for a smoother experience.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[48px] shadow-2xl shadow-slate-200 border border-slate-100 overflow-hidden">
+                <div class="grid lg:grid-cols-2">
+                    <div class="p-12 lg:p-20">
+                        <h2 class="text-sm font-bold text-sky-600 uppercase tracking-[0.3em] mb-4">Contact Us</h2>
+                        <h3 class="text-4xl font-extrabold text-slate-900 mb-12">Visit Our Clinic</h3>
+                        
+                        <div class="space-y-10">
+                            <div class="flex gap-6">
+                                <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1">Our Location</h4>
+                                    <p class="text-slate-500">Bhattakufer, Shimla,<br>Himachal Pradesh 171006</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-6">
+                                <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="phone" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1">Call Us</h4>
+                                    <a href="tel:09459728999" class="text-slate-500 hover:text-sky-600 transition-colors">094597 28999</a>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-6">
+                                <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="clock" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1">Working Hours</h4>
+                                    <p class="text-slate-500">Mon - Sat: 10:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-16 flex gap-4">
+                            <a href="#" class="w-12 h-12 bg-slate-100 text-slate-600 rounded-xl flex items-center justify-center hover:bg-sky-600 hover:text-white transition-all">
+                                <i data-lucide="instagram" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-100 text-slate-600 rounded-xl flex items-center justify-center hover:bg-sky-600 hover:text-white transition-all">
+                                <i data-lucide="facebook" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-100 text-slate-600 rounded-xl flex items-center justify-center hover:bg-sky-600 hover:text-white transition-all">
+                                <i data-lucide="message-square" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="relative min-h-[400px] bg-slate-100">
+                        <div class="absolute inset-0 flex items-center justify-center p-8">
+                            <div class="text-center">
+                                <i data-lucide="map-pin" class="w-12 h-12 text-sky-600 mx-auto mb-4"></i>
+                                <p class="font-bold text-slate-900 mb-2">Google Maps View</p>
+                                <p class="text-sm text-slate-500 mb-6">Bhattakufer, Shimla, HP</p>
+                                <a href="https://share.google/RyGgngVrEf0RkZKqT" target="_blank" rel="noopener noreferrer" class="bg-white px-6 py-3 rounded-xl font-bold text-slate-900 shadow-lg hover:shadow-xl transition-all inline-block">
+                                    Get Directions
+                                </a>
+                            </div>
+                        </div>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3416.74123456789!2d77.19!3d31.1!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDA2JzAwLjAiTiA3N8KwMTEnMjQuMCJF!5e0!3m2!1sen!2sin!4v1234567890" class="absolute inset-0 w-full h-full border-0 grayscale opacity-50 contrast-125" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 pt-20 pb-10 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 bg-sky-600 rounded-xl flex items-center justify-center text-white">
+                            <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold tracking-tight text-slate-900 leading-none">SURYA DENTAL</h1>
+                            <p class="text-[10px] font-semibold text-sky-600 tracking-[0.2em] uppercase mt-0.5">& Implant Center</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-500 max-w-sm leading-relaxed mb-8">
+                        Providing the best dental care in Shimla with a focus on patient comfort, kindness, and professional excellence.
+                    </p>
+                    <div class="flex items-center gap-2 text-amber-400">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <span class="text-slate-900 font-bold ml-2">5.0 Rating</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-6">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#services" class="text-slate-500 hover:text-sky-600 transition-colors">Services</a></li>
+                        <li><a href="#about" class="text-slate-500 hover:text-sky-600 transition-colors">About</a></li>
+                        <li><a href="#reviews" class="text-slate-500 hover:text-sky-600 transition-colors">Reviews</a></li>
+                        <li><a href="#faq" class="text-slate-500 hover:text-sky-600 transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="text-slate-500 hover:text-sky-600 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-6">Contact</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-slate-500">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-sky-600 flex-shrink-0"></i>
+                            <span>Bhattakufer, Shimla, HP 171006</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-500">
+                            <i data-lucide="phone" class="w-5 h-5 text-sky-600 flex-shrink-0"></i>
+                            <a href="tel:09459728999" class="hover:text-sky-600 transition-colors">094597 28999</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-10 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-400 text-sm">
+                    © <span id="year"></span> Surya Dental Clinic & Implant Center. All rights reserved.
+                </p>
+                <div class="flex gap-8 text-sm font-medium text-slate-400">
+                    <a href="#" class="hover:text-sky-600 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-sky-600 transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Call Button for Mobile -->
+    <a href="tel:09459728999" class="fixed bottom-6 right-6 z-50 md:hidden bg-sky-600 text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+        <i data-lucide="phone" class="w-7 h-7"></i>
+    </a>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set Current Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/80', 'backdrop-blur-md', 'py-3', 'border-slate-200', 'shadow-sm');
+                navbar.classList.remove('bg-transparent', 'py-5', 'border-transparent');
+            } else {
+                navbar.classList.remove('bg-white/80', 'backdrop-blur-md', 'py-3', 'border-slate-200', 'shadow-sm');
+                navbar.classList.add('bg-transparent', 'py-5', 'border-transparent');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            if (isOpen) {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+        // FAQ Accordion
+        const faqButtons = document.querySelectorAll('.faq-button');
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('.rotate-icon');
+                const isOpen = content.classList.contains('open');
+
+                // Close all other FAQs
+                document.querySelectorAll('.faq-content').forEach(c => c.classList.remove('open'));
+                document.querySelectorAll('.rotate-icon').forEach(i => i.classList.remove('open'));
+
+                if (!isOpen) {
+                    content.classList.add('open');
+                    icon.classList.add('open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
